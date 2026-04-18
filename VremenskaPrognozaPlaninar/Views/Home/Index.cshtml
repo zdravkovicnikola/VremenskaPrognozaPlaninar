@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Početna";
+}
+
+<div class="glavno">
+    <div class="prvi-iframe">
+        <center>
+            <p>
+                Izaberite grad:
+                <select id="gradSelect" onchange="prikaziGrad(this.value)">
+                    <option value="beograd">Beograd</option>
+                    <option value="novi-sad">Novi Sad</option>
+                    <option value="nis">Niš</option>
+                </select>
+            </p>
+        </center>
+        <iframe id="prognoza" src="https://naslovi.net/vremenska-prognoza/beograd"></iframe>
+    </div>
+    <div class="drugi-iframe">
+        <iframe id="destinacije" src="/Home/Grad?ime=beograd"></iframe>
+    </div>
+</div>

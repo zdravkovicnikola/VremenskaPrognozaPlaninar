@@ -1,0 +1,87 @@
+﻿body {
+    background-image: url('slike/oblaci.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.meni {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    width: fit-content;
+    border: 1px solid #ccc;
+}
+
+.strana {
+    padding: 15px 30px;
+    text-decoration: none;
+    color: purple;
+    background-color: white;
+    font-weight: bold;
+}
+
+    .strana:hover {
+        background-color: lightgray;
+    }
+
+.aktivna {
+    background-color: orange !important;
+    color: white !important;
+}
+
+.naslov {
+    color: orange;
+    font-size: 40px;
+    font-family: Calibri, sans-serif;
+    font-weight: bold;
+    margin-top: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.glavno {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+    max-width: 1100px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    flex: 1; 
+}
+
+.prvi-iframe {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    box-sizing: border-box;
+    width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.drugi-iframe {
+    padding: 10px;
+    box-sizing: border-box;
+    width: 400px;
+    border-radius: 10px;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    color: orange;
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+    font-weight: bold;
+}
